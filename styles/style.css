@@ -1,4 +1,4 @@
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
  
   body {
     font-family: 'Open Sans', sans-serif;
@@ -361,7 +361,7 @@
  
   .imagen-testimonio {
     grid-area: imagen-testimonio;
-    background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=70');
+    background-image: url('../assets/images/Layer\ 19.png');
     background-size: cover;
     background-position: center top;
   }
@@ -551,4 +551,1215 @@
     color: rgba(255,255,255,0.28);
     justify-self: end;
   }
- 
+
+@media (max-width: 479px) {
+
+  a { text-decoration: none; }
+  ul { list-style: none; }
+  img { display: block; width: 100%; }
+
+  .barra-nav {
+    display: grid;
+    grid-template-areas: 
+      "logo-nav"
+      "menu-nav";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: center;
+    padding: 15px 15px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    gap: 15px;
+    background: rgba(42,47,72,0.4);
+  }
+
+  .logo-nav {
+    grid-area: logo-nav;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-align: center;
+  }
+
+  .lista-nav {
+    grid-area: menu-nav;
+    display: grid;
+    grid-template-areas: 
+      "en-caracteristicas en-trabajos"
+      "en-equipo en-testimonios"
+      "en-descarga en-descarga";
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    justify-items: center;
+    gap: 12px 25px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .en-caracteristicas { grid-area: en-caracteristicas; }
+  .en-trabajos        { grid-area: en-trabajos; }
+  .en-equipo          { grid-area: en-equipo; }
+  .en-testimonios     { grid-area: en-testimonios; }
+  .en-descarga        { grid-area: en-descarga; }
+
+  .lista-nav a {
+    font-family: 'Raleway', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.9);
+    transition: color 0.2s;
+    padding: 5px;
+  }
+  .lista-nav a:hover { color: #ffffff; }
+
+  #inicio {
+    display: grid;
+    grid-template-areas: "contenido-hero";
+    grid-template-rows: auto;
+    min-height: 100vh;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    background-color: #3a3f5c;
+    background-image:
+      linear-gradient(rgba(42,47,72,0.88), rgba(42,47,72,0.88)),
+      url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1400&q=60');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 20px 60px;
+  }
+
+  .contenido-hero {
+    grid-area: contenido-hero;
+    display: grid;
+    grid-template-areas:
+      "titulo-hero"
+      "parrafo-hero"
+      "boton-hero";
+    justify-items: center;
+    max-width: 100%;
+  }
+
+  .titulo-hero {
+    grid-area: titulo-hero;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 20px;
+  }
+
+  .parrafo-hero {
+    grid-area: parrafo-hero;
+    color: rgba(255,255,255,0.85);
+    font-size: 14px;
+    max-width: 100%;
+    margin-bottom: 30px;
+    padding: 0 5px;
+    line-height: 1.8;
+  }
+
+  .boton-hero {
+    grid-area: boton-hero;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    background: #e84040;
+    color: #ffffff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    transition: background 0.2s;
+  }
+  .boton-hero:hover { background: #c93333; }
+
+  #caracteristicas {
+    display: grid;
+    grid-template-areas:
+      "icono-1"
+      "icono-2"
+      "icono-3"
+      "icono-4"
+      "icono-5"
+      "icono-6";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, auto);
+    padding: 60px 20px;
+    background: #ffffff;
+    gap: 35px;
+  }
+
+  .icono-1 { grid-area: icono-1; }
+  .icono-2 { grid-area: icono-2; }
+  .icono-3 { grid-area: icono-3; }
+  .icono-4 { grid-area: icono-4; }
+  .icono-5 { grid-area: icono-5; }
+  .icono-6 { grid-area: icono-6; }
+
+  .tarjeta-icono {
+    display: grid;
+    grid-template-areas:
+      "figura-icono"
+      "nombre-icono"
+      "desc-icono";
+    justify-items: center;
+    text-align: center;
+    padding: 20px 15px;
+  }
+
+  .figura-icono {
+    grid-area: figura-icono;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 18px;
+  }
+
+  .nombre-icono {
+    grid-area: nombre-icono;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #444444;
+    margin-bottom: 12px;
+  }
+
+  .desc-icono {
+    grid-area: desc-icono;
+    font-size: 14px;
+    color: #777777;
+    max-width: 280px;
+    line-height: 1.8;
+  }
+
+  #trabajos {
+    display: grid;
+    grid-template-areas:
+      "img-a"
+      "img-b"
+      "img-c"
+      "img-d"
+      "img-e"
+      "img-f"
+      "img-g"
+      "img-h";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(8, 280px);
+  }
+
+  .img-a { grid-area: img-a; }
+  .img-b { grid-area: img-b; }
+  .img-c { grid-area: img-c; }
+  .img-d { grid-area: img-d; }
+  .img-e { grid-area: img-e; }
+  .img-f { grid-area: img-f; }
+  .img-g { grid-area: img-g; }
+  .img-h { grid-area: img-h; }
+
+  .celda-imagen {
+    display: grid;
+    grid-template-areas: "capa-imagen";
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .foto-trabajo {
+    grid-area: capa-imagen;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .overlay-trabajo {
+    grid-area: capa-imagen;
+    display: grid;
+    grid-template-areas:
+      "nombre-trabajo"
+      "tipo-trabajo";
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    background: rgba(232, 64, 64, 0.95);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    z-index: 2;
+    padding: 20px;
+  }
+
+  .nombre-trabajo {
+    grid-area: nombre-trabajo;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+
+  .tipo-trabajo {
+    grid-area: tipo-trabajo;
+    font-size: 14px;
+    color: rgba(255,255,255,0.9);
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  .celda-imagen:hover .foto-trabajo  { transform: scale(1.07); }
+  .celda-imagen:hover .overlay-trabajo { opacity: 1; }
+
+  #equipo {
+    display: grid;
+    grid-template-areas: 
+      "miembro-1"
+      "miembro-2"
+      "miembro-3"
+      "miembro-4";
+    grid-template-columns: 1fr;
+    padding: 60px 20px;
+    background: #ffffff;
+    row-gap: 50px;
+  }
+
+  .miembro-1 { grid-area: miembro-1; }
+  .miembro-2 { grid-area: miembro-2; }
+  .miembro-3 { grid-area: miembro-3; }
+  .miembro-4 { grid-area: miembro-4; }
+
+  .tarjeta-miembro {
+    display: grid;
+    grid-template-areas:
+      "foto-miembro"
+      "nombre-miembro"
+      "cargo-miembro"
+      "bio-miembro"
+      "redes-miembro";
+    grid-template-rows: auto auto auto 1fr auto;
+    align-items: start;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .foto-miembro {
+    grid-area: foto-miembro;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 20px;
+    border-radius: 50%;
+  }
+
+  .nombre-miembro {
+    grid-area: nombre-miembro;
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #444444;
+    margin-bottom: 6px;
+  }
+
+  .cargo-miembro {
+    grid-area: cargo-miembro;
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #e84040;
+    margin-bottom: 15px;
+  }
+
+  .bio-miembro {
+    grid-area: bio-miembro;
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    max-width: 300px;
+  }
+
+  .redes-miembro {
+    grid-area: redes-miembro;
+    display: grid;
+    grid-template-areas: "red-f red-t red-in";
+    grid-template-columns: repeat(3, 32px);
+    column-gap: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .red-f  { grid-area: red-f; }
+  .red-t  { grid-area: red-t; }
+  .red-in { grid-area: red-in; }
+
+  .icono-red {
+    display: grid;
+    grid-template-areas: "letra-red";
+    align-items: center;
+    justify-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #dddddd;
+    color: #bbbbbb;
+    font-size: 12px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    transition: border-color 0.2s, color 0.2s;
+    border-radius: 50%;
+  }
+  .icono-red:hover { border-color: #e84040; color: #e84040; }
+  .letra-red { grid-area: letra-red; }
+
+  #testimonios {
+    display: grid;
+    grid-template-areas: 
+      "imagen-testimonio"
+      "cita-testimonio";
+    grid-template-columns: 1fr;
+    grid-template-rows: 300px auto;
+    min-height: auto;
+  }
+
+  .imagen-testimonio {
+    grid-area: imagen-testimonio;
+    background-image: url('../assets/images/Layer\ 19.png');
+    background-size: cover;
+    background-position: center top;
+  }
+
+  .cita-testimonio {
+    grid-area: cita-testimonio;
+    background: #4a3d5c;
+    display: grid;
+    grid-template-areas:
+      "texto-cita"
+      "autor-cita"
+      "puntos-cita";
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    padding: 50px 25px;
+  }
+
+  .texto-cita {
+    grid-area: texto-cita;
+    font-style: italic;
+    font-size: 20px;
+    color: #ffffff;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    max-width: 100%;
+  }
+
+  .autor-cita {
+    grid-area: autor-cita;
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 25px;
+  }
+
+  .puntos-cita {
+    grid-area: puntos-cita;
+    display: grid;
+    grid-template-areas: "punto-1 punto-2 punto-3 punto-4";
+    grid-template-columns: repeat(4, 12px);
+    column-gap: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .punto-1 { grid-area: punto-1; }
+  .punto-2 { grid-area: punto-2; }
+  .punto-3 { grid-area: punto-3; }
+  .punto-4 { grid-area: punto-4; }
+
+  .punto-nav {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+  }
+  .punto-nav.activo { background: #ffffff; }
+
+  #descarga {
+    display: grid;
+    grid-template-areas:
+      "titulo-descarga"
+      "subtitulo-descarga"
+      "boton-descarga";
+    justify-items: center;
+    text-align: center;
+    padding: 80px 25px;
+    background: #ffffff;
+  }
+
+  .titulo-descarga {
+    grid-area: titulo-descarga;
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: #444444;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+
+  .subtitulo-descarga {
+    grid-area: subtitulo-descarga;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #999999;
+    margin-bottom: 35px;
+  }
+
+  .boton-descarga {
+    grid-area: boton-descarga;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    background: #e84040;
+    color: #ffffff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 16px 40px;
+    transition: background 0.2s;
+  }
+  .boton-descarga:hover { background: #c93333; }
+
+  .pie-pagina {
+    display: grid;
+    grid-template-areas: 
+      "col-ubicacion"
+      "col-compartir"
+      "col-acerca";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, auto);
+    background: #2d2d2d;
+    padding: 50px 25px;
+    row-gap: 40px;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .col-ubicacion { grid-area: col-ubicacion; }
+  .col-compartir { grid-area: col-compartir; justify-self: center; text-align: center; }
+  .col-acerca    { grid-area: col-acerca; }
+
+  .titulo-pie {
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 18px;
+  }
+
+  .texto-pie {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.9;
+  }
+
+  .iconos-sociales {
+    display: grid;
+    grid-template-areas: "pie-fb pie-tw pie-ig";
+    grid-template-columns: repeat(3, 36px);
+    column-gap: 10px;
+    justify-content: center;
+    margin-top: 12px;
+  }
+
+  .pie-fb { grid-area: pie-fb; }
+  .pie-tw { grid-area: pie-tw; }
+  .pie-ig { grid-area: pie-ig; }
+
+  .icono-social {
+    display: grid;
+    grid-template-areas: "letra-social";
+    align-items: center;
+    justify-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    transition: border-color 0.2s, color 0.2s;
+    border-radius: 50%;
+  }
+  .icono-social:hover { border-color: #e84040; color: #e84040; }
+  .letra-social { grid-area: letra-social; }
+
+  .barra-copyright {
+    display: grid;
+    grid-template-areas: 
+      "derechos"
+      "credito";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    background: #222222;
+    padding: 20px 25px;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    row-gap: 10px;
+  }
+
+  .derechos {
+    grid-area: derechos;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .credito {
+    grid-area: credito;
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    justify-self: center;
+  }
+}
+@media (min-width: 480px) and (max-width: 767px) {
+
+  .barra-nav {
+    padding: 20px 30px;
+    gap: 18px;
+  }
+  
+  .logo-nav {
+    font-size: 18px;
+    letter-spacing: 3px;
+  }
+  
+  .lista-nav {
+    grid-template-areas: "en-caracteristicas en-trabajos en-equipo en-testimonios en-descarga";
+    grid-template-columns: repeat(5, auto);
+    grid-template-rows: auto;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .lista-nav a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+  
+  #inicio {
+    padding: 160px 30px 80px;
+  }
+  
+  .titulo-hero {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+  }
+  
+  .parrafo-hero {
+    font-size: 15px;
+    max-width: 450px;
+    margin-bottom: 35px;
+  }
+  
+  .boton-hero {
+    font-size: 12px;
+    padding: 16px 36px;
+    letter-spacing: 2.5px;
+  }
+  
+  #caracteristicas {
+    grid-template-areas:
+      "icono-1 icono-2"
+      "icono-3 icono-4"
+      "icono-5 icono-6";
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+    padding: 80px 30px;
+    gap: 40px 25px;
+  }
+  
+  .tarjeta-icono {
+    padding: 25px 15px;
+  }
+  
+  .figura-icono {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 18px;
+  }
+  
+  .nombre-icono {
+    font-size: 12px;
+    letter-spacing: 2.5px;
+  }
+  
+  .desc-icono {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  
+  #trabajos {
+    grid-template-areas:
+      "img-a img-b"
+      "img-c img-d"
+      "img-e img-f"
+      "img-g img-h";
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 300px);
+  }
+  
+  .overlay-trabajo {
+    background: rgba(232, 64, 64, 0.9);
+  }
+  
+  .nombre-trabajo {
+    font-size: 12px;
+    letter-spacing: 2.5px;
+  }
+  
+  .tipo-trabajo {
+    font-size: 14px;
+  }
+  
+  #equipo {
+    grid-template-areas: 
+      "miembro-1 miembro-2"
+      "miembro-3 miembro-4";
+    grid-template-columns: repeat(2, 1fr);
+    padding: 80px 30px;
+    gap: 50px 30px;
+  }
+  
+  .foto-miembro {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+  }
+  
+  .nombre-miembro {
+    font-size: 17px;
+  }
+  
+  .cargo-miembro {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+  
+  .bio-miembro {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  
+  /* TESTIMONIOS */
+  #testimonios {
+    grid-template-rows: 350px auto;
+  }
+  
+  .imagen-testimonio {
+    background-position: center 20%;
+  }
+  
+  .cita-testimonio {
+    padding: 60px 40px;
+  }
+  
+  .texto-cita {
+    font-size: 22px;
+    max-width: 500px;
+  }
+  
+  .autor-cita {
+    font-size: 12px;
+    letter-spacing: 2.5px;
+  }
+  
+  /* DESCARGA */
+  #descarga {
+    padding: 100px 40px;
+  }
+  
+  .titulo-descarga {
+    font-size: 30px;
+  }
+  
+  .subtitulo-descarga {
+    font-size: 13px;
+    letter-spacing: 3px;
+  }
+  
+  .boton-descarga {
+    font-size: 13px;
+    padding: 18px 50px;
+  }
+  
+  /* FOOTER */
+  .pie-pagina {
+    padding: 60px 40px;
+    gap: 50px;
+  }
+  
+  .titulo-pie {
+    font-size: 13px;
+    letter-spacing: 2.5px;
+  }
+  
+  .texto-pie {
+    font-size: 15px;
+  }
+  
+  .barra-copyright {
+    padding: 25px 40px;
+  }
+  
+  .derechos, .credito {
+    font-size: 14px;
+  }
+}@media (min-width: 768px) and (max-width: 991px) {
+  
+  body {
+    font-size: 15px;
+  }
+  
+  .barra-nav {
+    grid-template-areas: "logo-nav menu-nav";
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto;
+    justify-items: stretch;
+    padding: 25px 50px;
+    background: transparent;
+  }
+  
+  .logo-nav {
+    justify-self: start;
+    font-size: 16px;
+  }
+  
+  .lista-nav {
+    grid-template-areas: "en-caracteristicas en-trabajos en-equipo en-testimonios en-descarga";
+    grid-template-columns: repeat(5, auto);
+    grid-template-rows: auto;
+    column-gap: 25px;
+    justify-content: end;
+    justify-items: end;
+    gap: 0;
+  }
+  
+  .lista-nav a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    padding: 0;
+  }
+  
+  #inicio {
+    padding: 0 50px;
+    min-height: 100vh;
+  }
+  
+  .contenido-hero {
+    max-width: 700px;
+  }
+  
+  .titulo-hero {
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+  }
+  
+  .parrafo-hero {
+    font-size: 16px;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+  
+  .boton-hero {
+    font-size: 12px;
+    padding: 18px 45px;
+    letter-spacing: 2.5px;
+  }
+  
+  #caracteristicas {
+    grid-template-areas:
+      "icono-1 icono-2 icono-3"
+      "icono-4 icono-5 icono-6";
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    padding: 100px 50px;
+    gap: 50px 30px;
+  }
+  
+  .tarjeta-icono {
+    padding: 30px 20px;
+  }
+  
+  .figura-icono {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+  }
+  
+  .nombre-icono {
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    margin-bottom: 15px;
+  }
+  
+  .desc-icono {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 250px;
+  }
+  
+  #trabajos {
+    grid-template-areas:
+      "img-a img-b img-c img-d"
+      "img-e img-f img-g img-h";
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 250px);
+  }
+  
+  .overlay-trabajo {
+    background: #e84040;
+  }
+  
+  .nombre-trabajo {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+  }
+  
+  .tipo-trabajo {
+    font-size: 13px;
+  }
+  
+  #equipo {
+    grid-template-areas: "miembro-1 miembro-2 miembro-3 miembro-4";
+    grid-template-columns: repeat(4, 1fr);
+    padding: 100px 40px;
+    gap: 25px;
+  }
+  
+  .tarjeta-miembro {
+    justify-items: start;
+    text-align: left;
+  }
+  
+  .foto-miembro {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 0;
+    margin-bottom: 16px;
+  }
+  
+  .nombre-miembro {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  
+  .cargo-miembro {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+  }
+  
+  .bio-miembro {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+  }
+  
+  .redes-miembro {
+    grid-template-columns: repeat(3, 26px);
+    column-gap: 6px;
+    justify-content: start;
+  }
+  
+  .icono-red {
+    width: 26px;
+    height: 26px;
+    font-size: 11px;
+    border-radius: 0;
+  }
+  
+  #testimonios {
+    grid-template-areas: "imagen-testimonio cita-testimonio";
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    min-height: 400px;
+  }
+  
+  .imagen-testimonio {
+    background-position: center top;
+  }
+  
+  .cita-testimonio {
+    justify-items: start;
+    text-align: left;
+    padding: 60px 50px;
+  }
+  
+  .texto-cita {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    max-width: 100%;
+  }
+  
+  .autor-cita {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+  }
+  
+  .puntos-cita {
+    justify-content: start;
+    grid-template-columns: repeat(4, 9px);
+    column-gap: 6px;
+  }
+  
+  .punto-nav {
+    width: 9px;
+    height: 9px;
+  }
+  
+  #descarga {
+    padding: 100px 50px;
+  }
+  
+  .titulo-descarga {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .subtitulo-descarga {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    margin-bottom: 30px;
+  }
+  
+  .boton-descarga {
+    font-size: 11px;
+    padding: 14px 40px;
+    letter-spacing: 2px;
+  }
+  
+  .pie-pagina {
+    grid-template-areas: "col-ubicacion col-compartir col-acerca";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    padding: 70px 50px;
+    column-gap: 40px;
+    justify-items: stretch;
+    text-align: left;
+  }
+  
+  .col-ubicacion { text-align: left; }
+  .col-compartir { 
+    justify-self: center; 
+    text-align: center; 
+  }
+  .col-acerca { text-align: left; }
+  
+  .titulo-pie {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    margin-bottom: 14px;
+  }
+  
+  .texto-pie {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  
+  .iconos-sociales {
+    grid-template-columns: repeat(3, 30px);
+    column-gap: 6px;
+    margin-top: 6px;
+  }
+  
+  .icono-social {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 0;
+  }
+  
+  .barra-copyright {
+    grid-template-areas: "derechos credito";
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    padding: 18px 50px;
+    justify-items: stretch;
+  }
+  
+  .derechos {
+    font-size: 12px;
+    justify-self: start;
+  }
+  
+  .credito {
+    font-size: 12px;
+    justify-self: end;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  
+  .barra-nav {
+    padding: 25px 80px;
+  }
+  
+  .logo-nav {
+    font-size: 17px;
+  }
+  
+  .lista-nav {
+    column-gap: 35px;
+  }
+  
+  .lista-nav a {
+    font-size: 12px;
+  }
+  
+  .titulo-hero {
+    font-size: 46px;
+    letter-spacing: 3px;
+  }
+  
+  .parrafo-hero {
+    font-size: 17px;
+    max-width: 600px;
+  }
+  
+  #caracteristicas {
+    padding: 120px 80px;
+    gap: 60px 40px;
+  }
+  
+  .tarjeta-icono {
+    padding: 35px 25px;
+  }
+  
+  .figura-icono {
+    width: 75px;
+    height: 75px;
+  }
+  
+  .nombre-icono {
+    font-size: 13px;
+  }
+  
+  .desc-icono {
+    font-size: 15px;
+    max-width: 280px;
+  }
+  
+  #trabajos {
+    grid-template-rows: repeat(2, 280px);
+  }
+  
+  #equipo {
+    padding: 120px 60px;
+    gap: 30px;
+  }
+  
+  .foto-miembro {
+    margin-bottom: 18px;
+  }
+  
+  .nombre-miembro {
+    font-size: 16px;
+  }
+  
+  .cargo-miembro {
+    font-size: 10.5px;
+  }
+  
+  .bio-miembro {
+    font-size: 13.5px;
+    margin-bottom: 16px;
+  }
+  
+  #testimonios {
+    min-height: 450px;
+  }
+  
+  .cita-testimonio {
+    padding: 70px 60px;
+  }
+  
+  .texto-cita {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+  
+  .autor-cita {
+    font-size: 11px;
+    margin-bottom: 25px;
+  }
+  
+  #descarga {
+    padding: 120px 60px;
+  }
+  
+  .titulo-descarga {
+    font-size: 36px;
+  }
+  
+  .subtitulo-descarga {
+    font-size: 11px;
+  }
+  
+  .boton-descarga {
+    font-size: 12px;
+    padding: 16px 45px;
+  }
+  
+  .pie-pagina {
+    padding: 80px 80px;
+    column-gap: 60px;
+  }
+  
+  .titulo-pie {
+    font-size: 11px;
+  }
+  
+  .texto-pie {
+    font-size: 14px;
+  }
+  
+  .barra-copyright {
+    padding: 22px 80px;
+  }
+}
